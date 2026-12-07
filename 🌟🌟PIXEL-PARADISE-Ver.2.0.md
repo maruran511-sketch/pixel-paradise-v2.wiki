@@ -1,4 +1,5 @@
 📖ストーリー・冒険ログ
+<img width="899" height="391" alt="10050" src="https://github.com/user-attachments/assets/77299696-360a-43ef-9a99-0b90b19663ef" />
 星の結晶が砕け、魔王の封印が弱まり始めた。世界を救う冒険が始まる。
 
 基本操作
